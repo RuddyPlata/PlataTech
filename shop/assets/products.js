@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-11-27 08:00:15 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-11-30 08:01:07 -0400";
 
 window.PRODUCTS = [
   {
@@ -1065,7 +1065,7 @@ window.PRODUCTS = [
     brand: "OUKITEL",
     name: "WP60 GT 5G",
     variant: "512GB, 7.2\" 120HZ, 48GB RAM 12+36, 108MP, 10000 MAH",
-    price: 22799, oldPrice: null,
+    price: 23799, oldPrice: null,
     short: "512GB / 48GB RAM / 7.2\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "7.2\" 120HZ", "48GB RAM 12+36", "108MP", "10000 MAH"],
     image: null,
@@ -1601,20 +1601,6 @@ window.PRODUCTS = [
     short: "256GB / 12GB RAM / 6.99\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.99\" AMOLED 120HZ", "12GB RAM 6+6"],
     image: "https://drive.google.com/thumbnail?id=1oKdceiOQQ0VXqYqEDmA93_FNLMO5PHBW&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 1289,
-    slug: "xiaomi-note-13-pro-256gb-6-67-120hz-8gb-ram-2",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "NOTE 13 PRO",
-    variant: "256GB, 6.67\" 120HZ, 8GB RAM, 200MP",
-    price: 14099, oldPrice: null,
-    short: "256GB / 8GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.67\" 120HZ", "8GB RAM", "200MP"],
-    image: "https://drive.google.com/thumbnail?id=1glN2z2zVPHCkFizPQV7R6Om0ONNIvv2U&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
