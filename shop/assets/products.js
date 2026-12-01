@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-11-30 08:01:07 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-01 08:01:12 -0400";
 
 window.PRODUCTS = [
   {
@@ -1605,6 +1605,20 @@ window.PRODUCTS = [
     stock: 3
   },
   {
+    id: 1291,
+    slug: "xiaomi-note-13-pro-5g-256gb-6-67-120hz-16gb-ram-8",
+    category: "celulares",
+    brand: "XIAOMI",
+    name: "NOTE 13 PRO 5G",
+    variant: "256GB, 6.67\" 120HZ, 16GB RAM 8+8, 200MP",
+    price: 14899, oldPrice: null,
+    short: "256GB / 16GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["256GB", "6.67\" 120HZ", "16GB RAM 8+8", "200MP"],
+    image: "https://drive.google.com/thumbnail?id=1wgZY6oYkL7rnFq6twunO8IgO0urHmGhA&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
     id: 1280,
     slug: "xiaomi-note-17-pro-5g-256gb-6-83-amoled-120hz-12g",
     category: "celulares",
@@ -1951,20 +1965,6 @@ window.PRODUCTS = [
     short: "256GB / 16GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.7\" AMOLED 120HZ", "16GB RAM 8+8"],
     image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 238,
-    slug: "samsung-galaxy-s25-ultra-tpa-gto-ds-1tb-6-9-12gb-ram",
-    category: "celulares",
-    brand: "SAMSUNG",
-    name: "GALAXY S25 ULTRA TPA/GTO DS",
-    variant: "1TB, 6.9\", 12GB RAM",
-    price: 58299, oldPrice: null,
-    short: "1TB / 12GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["1TB", "6.9\"", "12GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1heaZMccThr3aHkNlxZ18Ky2PcL5jz5hg&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
