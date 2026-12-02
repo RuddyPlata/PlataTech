@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-01 08:01:12 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-02 08:01:04 -0400";
 
 window.PRODUCTS = [
   {
@@ -243,20 +243,6 @@ window.PRODUCTS = [
     short: "32GB / 3GB RAM / 10.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["32GB", "10.1\"", "3GB RAM", "COVER", "4G LTE", "HACE LLAMADAS"],
     image: null,
-    gradient: ["#1f3a4a", "#0a1a25"],
-    stock: 3
-  },
-  {
-    id: 243,
-    slug: "generic-m-horse-pad-17-pro-128gb-10-1-hd-12gb-ram-6-6",
-    category: "tablets",
-    brand: "Generic",
-    name: "M-HORSE PAD 17 PRO",
-    variant: "128GB, 10.1 HD, 12GB RAM, 6+6, 4G LTE, HACE LLAMADAS, COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL",
-    price: 8599, oldPrice: null,
-    short: "128GB / 12GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
-    specs: ["128GB", "10.1 HD", "12GB RAM", "6+6", "4G LTE", "HACE LLAMADAS", "COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL"],
-    image: "https://drive.google.com/thumbnail?id=1_wkrzSPC0WBqewtWt6WQw96fG-4u045L&sz=w800",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -835,20 +821,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 91,
-    slug: "oukitel-c26-128gb-6-63-90hz-16gb-ram-4",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "C26",
-    variant: "128GB, 6.63\" 90HZ, 16GB RAM 4+12",
-    price: 7799, oldPrice: null,
-    short: "128GB / 16GB RAM / 6.63\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.63\" 90HZ", "16GB RAM 4+12"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 82,
     slug: "oukitel-c61-128gb-6-88-16gb-ram-4-12",
     category: "celulares",
@@ -872,20 +844,6 @@ window.PRODUCTS = [
     price: 8499, oldPrice: null,
     short: "128GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.88\". 16GB RAM 4+12"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 86,
-    slug: "oukitel-c62-gt-gaming-128gb-6-88-16gb-ram-4-12-d",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "C62 GT GAMING",
-    variant: "128GB, 6.88\". 16GB RAM 4+12, DOBLE PANTALLA",
-    price: 8999, oldPrice: null,
-    short: "128GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.88\". 16GB RAM 4+12", "DOBLE PANTALLA"],
     image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
@@ -1586,20 +1544,6 @@ window.PRODUCTS = [
     price: 13299, oldPrice: null,
     short: "128GB / 8GB RAM / 6.99\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.99\" AMOLED 120HZ", "8GB RAM 4+4"],
-    image: "https://drive.google.com/thumbnail?id=1oKdceiOQQ0VXqYqEDmA93_FNLMO5PHBW&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 250,
-    slug: "xiaomi-note-17-2027-256gb-6-99-amoled-120hz-12g",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "NOTE 17 2027",
-    variant: "256GB, 6.99\" AMOLED 120HZ, 12GB RAM 6+6",
-    price: 15299, oldPrice: null,
-    short: "256GB / 12GB RAM / 6.99\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.99\" AMOLED 120HZ", "12GB RAM 6+6"],
     image: "https://drive.google.com/thumbnail?id=1oKdceiOQQ0VXqYqEDmA93_FNLMO5PHBW&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
