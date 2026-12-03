@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-02 08:01:04 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-03 08:02:27 -0400";
 
 window.PRODUCTS = [
   {
@@ -1348,20 +1348,6 @@ window.PRODUCTS = [
     price: 24299, oldPrice: null,
     short: "256GB / 16GB RAM / 6.78\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.78\" AMOLED 144HZ", "16GB RAM 8+8"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 138,
-    slug: "xiaomi-smart-camera-c200",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "SMART CAMERA C200",
-    variant: "",
-    price: 4299, oldPrice: null,
-    short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: [],
     image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3

@@ -100,7 +100,6 @@ window.PRODUCT_COSTS = Object.assign(window.PRODUCT_COSTS || {}, {
   271: 16999,
   136: 15999,
   137: 22299,
-  138: 2499,
   139: 2799,
   140: 3799,
   1266: 2799,
