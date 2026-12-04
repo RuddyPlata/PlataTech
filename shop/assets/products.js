@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-03 08:02:27 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-04 08:01:02 -0400";
 
 window.PRODUCTS = [
   {
@@ -681,20 +681,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 54,
-    slug: "alcatel-3-2026-64gb-6-52-9gb-ram-3-6",
-    category: "celulares",
-    brand: "ALCATEL",
-    name: "ALCATEL 3 2026",
-    variant: "64GB, 6.52\", 9GB RAM 3+6",
-    price: 6199, oldPrice: null,
-    short: "64GB / 9GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["64GB", "6.52\"", "9GB RAM 3+6"],
-    image: "https://drive.google.com/thumbnail?id=1wkYp5vzuI19XXIIb2cPA63xLoAFUEhtZ&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 58,
     slug: "zte-blade-a36-64gb-6-75-90hz-6gb-ram-2-4",
     category: "celulares",
@@ -1097,20 +1083,6 @@ window.PRODUCTS = [
     short: "512GB / 36GB RAM / 6.8\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.8\" 120HZ", "36GB RAM 12+24", "200MP", "33000 LINTERNA Y PROYECTOR"],
     image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 114,
-    slug: "itel-a50cs-64gb-6-6-90hz-6gb-ram-2-4",
-    category: "celulares",
-    brand: "ITEL",
-    name: "A50CS",
-    variant: "64GB, 6.6\" 90HZ, 6GB RAM 2+4",
-    price: 6299, oldPrice: null,
-    short: "64GB / 6GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["64GB", "6.6\" 90HZ", "6GB RAM 2+4"],
-    image: "https://drive.google.com/thumbnail?id=1-Hieaxx77ylB3q8EOduNiR42eG2RHmfm&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
