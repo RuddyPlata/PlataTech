@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-04 08:01:02 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-05 08:01:04 -0400";
 
 window.PRODUCTS = [
   {
@@ -233,6 +233,20 @@ window.PRODUCTS = [
     stock: 3
   },
   {
+    id: 1292,
+    slug: "lenovo-tab-k10-32gb-10-3-hd-3gb-ram-4g-l",
+    category: "tablets",
+    brand: "LENOVO",
+    name: "LENOVO TAB K10",
+    variant: "32GB, 10.3\" HD+, 3GB RAM, 4G LTE",
+    price: 6799, oldPrice: null,
+    short: "32GB / 3GB RAM / 10.3\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
+    specs: ["32GB", "10.3\" HD+", "3GB RAM", "4G LTE"],
+    image: "https://drive.google.com/thumbnail?id=1aFzuibQ0EKmSQAbmp0sY-cWRuwQYSBq5&sz=w800",
+    gradient: ["#1f3a4a", "#0a1a25"],
+    stock: 3
+  },
+  {
     id: 223,
     slug: "maxwest-astro-10r-32gb-10-1-3gb-ram-cover-4",
     category: "tablets",
@@ -243,6 +257,34 @@ window.PRODUCTS = [
     short: "32GB / 3GB RAM / 10.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["32GB", "10.1\"", "3GB RAM", "COVER", "4G LTE", "HACE LLAMADAS"],
     image: null,
+    gradient: ["#1f3a4a", "#0a1a25"],
+    stock: 3
+  },
+  {
+    id: 26,
+    slug: "generic-m-horse-pad-17-32gb-10-1-hd-8gb-ram-3-5-4",
+    category: "tablets",
+    brand: "Generic",
+    name: "M-HORSE PAD 17",
+    variant: "32GB, 10.1 HD, 8GB RAM, 3+5, 4G LTE, HACE LLAMADAS, COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL",
+    price: 7299, oldPrice: null,
+    short: "32GB / 8GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
+    specs: ["32GB", "10.1 HD", "8GB RAM", "3+5", "4G LTE", "HACE LLAMADAS", "COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL"],
+    image: null,
+    gradient: ["#1f3a4a", "#0a1a25"],
+    stock: 3
+  },
+  {
+    id: 243,
+    slug: "generic-m-horse-pad-17-pro-128gb-10-1-hd-12gb-ram-6-6",
+    category: "tablets",
+    brand: "Generic",
+    name: "M-HORSE PAD 17 PRO",
+    variant: "128GB, 10.1 HD, 12GB RAM, 6+6, 4G LTE, HACE LLAMADAS, COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL",
+    price: 8599, oldPrice: null,
+    short: "128GB / 12GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
+    specs: ["128GB", "10.1 HD", "12GB RAM", "6+6", "4G LTE", "HACE LLAMADAS", "COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL"],
+    image: "https://drive.google.com/thumbnail?id=1_wkrzSPC0WBqewtWt6WQw96fG-4u045L&sz=w800",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -397,20 +439,6 @@ window.PRODUCTS = [
     short: "64GB / 4GB RAM / 8.7\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["64GB", "8.7\"", "4GB RAM", "4G LTE", "HACE LLAMADAS"],
     image: "https://drive.google.com/thumbnail?id=1lee6ni8exmGDBQwnspr2A-egVIeZozEQ&sz=w800",
-    gradient: ["#1f3a4a", "#0a1a25"],
-    stock: 3
-  },
-  {
-    id: 35,
-    slug: "samsung-tab-a11-plus-x236-5g-128gb-11-6gb-ram-hace-llam",
-    category: "tablets",
-    brand: "SAMSUNG",
-    name: "SAMSUNG TAB A11+ PLUS X236 5G",
-    variant: "128GB, 11\", 6GB RAM, HACE LLAMADAS",
-    price: 17299, oldPrice: null,
-    short: "128GB / 6GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
-    specs: ["128GB", "11\"", "6GB RAM", "HACE LLAMADAS"],
-    image: null,
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -677,6 +705,20 @@ window.PRODUCTS = [
     short: "64GB / 8GB RAM / 6.56\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.56\" HD+ 90HZ", "8GB RAM 3+5"],
     image: "https://drive.google.com/thumbnail?id=1gFXTaIxELrUHLctUgBI6BUuWxQ_1pkeQ&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 56,
+    slug: "tcl-605-128gb-6-7-90hz-12gb-ram-4-8",
+    category: "celulares",
+    brand: "TCL",
+    name: "TCL 605",
+    variant: "128GB, 6.7\" 90HZ, 12GB RAM 4+8, 50MP",
+    price: 7699, oldPrice: null,
+    short: "128GB / 12GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["128GB", "6.7\" 90HZ", "12GB RAM 4+8", "50MP"],
+    image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1199,20 +1241,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 1290,
-    slug: "motorola-moto-g15-512gb-6-72-120hz-12gb-ram-4",
-    category: "celulares",
-    brand: "MOTOROLA",
-    name: "MOTO G15",
-    variant: "512GB, 6.72\" 120HZ, 12GB RAM 4+8, 50MP, 5200MAH",
-    price: 10499, oldPrice: null,
-    short: "512GB / 12GB RAM / 6.72\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["512GB", "6.72\" 120HZ", "12GB RAM 4+8", "50MP", "5200MAH"],
-    image: "https://drive.google.com/thumbnail?id=1plLI16sduuOmQxl-v001pmZ1gJ2eyvEu&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 254,
     slug: "motorola-moto-g17-128gb-6-72-fhd-12gb-ram-4",
     category: "celulares",
@@ -1433,20 +1461,6 @@ window.PRODUCTS = [
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
     image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 148,
-    slug: "xiaomi-redmi-a7-pro-64gb-6-9-120hz-8gb-ram-4-4",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "REDMI A7 PRO",
-    variant: "64GB, 6.9\" 120HZ, 8GB RAM 4+4, 6000 MAH",
-    price: 7799, oldPrice: null,
-    short: "64GB / 8GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["64GB", "6.9\" 120HZ", "8GB RAM 4+4", "6000 MAH"],
-    image: "https://ydctechnology.com/public/imagenes/ydctechnology/149/16650155006981983737.webp",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
