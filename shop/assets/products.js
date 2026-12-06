@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-05 08:01:04 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-06 08:01:05 -0400";
 
 window.PRODUCTS = [
   {
@@ -211,7 +211,7 @@ window.PRODUCTS = [
     brand: "STARLINK",
     name: "ANTENA STARLINK V4 MINI",
     variant: "",
-    price: 23999, oldPrice: null,
+    price: 20999, oldPrice: null,
     short: "Equipo de red original con garantia. Orientacion y configuracion incluidas para que funcione bien desde el principio.",
     specs: [],
     image: null,
@@ -411,20 +411,6 @@ window.PRODUCTS = [
     short: "256GB / 8GB RAM / 12.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["256GB", "12.1\"", "8GB RAM"],
     image: "https://drive.google.com/thumbnail?id=12Oq-jUCkgP1OYSbj-auaWf7rzAbU6C_m&sz=w800",
-    gradient: ["#1f3a4a", "#0a1a25"],
-    stock: 3
-  },
-  {
-    id: 32,
-    slug: "xiaomi-pad-7-128gb-11-2-144hz-8gb-ram",
-    category: "tablets",
-    brand: "XIAOMI",
-    name: "XIAOMI PAD 7",
-    variant: "128GB, 11.2\" 144HZ, 8GB RAM",
-    price: 20799, oldPrice: null,
-    short: "128GB / 8GB RAM / 11.2\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
-    specs: ["128GB", "11.2\" 144HZ", "8GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=17MCKWT69ywI4ULdzkAovVmAwP0t4XIMY&sz=w800",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -719,6 +705,20 @@ window.PRODUCTS = [
     short: "128GB / 12GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" 90HZ", "12GB RAM 4+8", "50MP"],
     image: null,
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 1293,
+    slug: "zte-blade-a35e-64gb-6-52-6gb-ram-2-4",
+    category: "celulares",
+    brand: "ZTE",
+    name: "BLADE A35E",
+    variant: "64GB, 6.52\", 6GB RAM 2+4",
+    price: 6799, oldPrice: null,
+    short: "64GB / 6GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["64GB", "6.52\"", "6GB RAM 2+4"],
+    image: "https://drive.google.com/thumbnail?id=1pxKEJoGOPW3mkNNv5XArMO4TathyS6g-&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1517,20 +1517,6 @@ window.PRODUCTS = [
     short: "128GB / 8GB RAM / 6.99\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.99\" AMOLED 120HZ", "8GB RAM 4+4"],
     image: "https://drive.google.com/thumbnail?id=1oKdceiOQQ0VXqYqEDmA93_FNLMO5PHBW&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 1291,
-    slug: "xiaomi-note-13-pro-5g-256gb-6-67-120hz-16gb-ram-8",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "NOTE 13 PRO 5G",
-    variant: "256GB, 6.67\" 120HZ, 16GB RAM 8+8, 200MP",
-    price: 14899, oldPrice: null,
-    short: "256GB / 16GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.67\" 120HZ", "16GB RAM 8+8", "200MP"],
-    image: "https://drive.google.com/thumbnail?id=1wgZY6oYkL7rnFq6twunO8IgO0urHmGhA&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
