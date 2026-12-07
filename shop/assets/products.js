@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-06 08:01:05 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-07 08:01:04 -0400";
 
 window.PRODUCTS = [
   {
