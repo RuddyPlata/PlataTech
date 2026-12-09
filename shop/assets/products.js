@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-09 08:00:13 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-09 15:10:22 -0400";
 
 window.PRODUCTS = [
   {
@@ -18,7 +18,7 @@ window.PRODUCTS = [
     price: 23999, oldPrice: null,
     short: "128GB / 8GB RAM / 15.6\". Laptop nueva con garantia de fabrica. Configuracion inicial y entrega lista para trabajar desde el dia uno.",
     specs: ["128GB SSD. 15.6\" FHD", "8GB RAM DDR5", "INTEL CORE I3 N305", "WINDOWS 11S"],
-    image: "https://drive.google.com/thumbnail?id=1wgI34SNGKGJ7uw1MIj0JVFVI6kbAWqtF&sz=w800",
+    image: "assets/img/ydc/y251.jpg",
     gradient: ["#2a2d3a", "#0f1218"],
     stock: 3
   },
@@ -32,7 +32,7 @@ window.PRODUCTS = [
     price: 27999, oldPrice: null,
     short: "256GB / 8GB RAM / 15.6\". Laptop nueva con garantia de fabrica. Configuracion inicial y entrega lista para trabajar desde el dia uno.",
     specs: ["256GB SSD. 15.6\" FHD", "8GB RAM DDR5", "INTEL CORE I3 N305", "WINDOWS 11S"],
-    image: "https://drive.google.com/thumbnail?id=1wgI34SNGKGJ7uw1MIj0JVFVI6kbAWqtF&sz=w800",
+    image: "assets/img/ydc/y263.jpg",
     gradient: ["#2a2d3a", "#0f1218"],
     stock: 3
   },
@@ -46,7 +46,7 @@ window.PRODUCTS = [
     price: 34499, oldPrice: null,
     short: "512GB / 8GB RAM / 15.6\". Laptop nueva con garantia de fabrica. Configuracion inicial y entrega lista para trabajar desde el dia uno.",
     specs: ["512GB SSD", "15.6\" FHD 2K 120HZ TOUCH", "8GB RAM DDR4-2666MHZ", "INTEL CORE I5-1334U 13VA GEN. 4.6GHZ", "WIFI 6", "BT 5.3", "WINDOWS 11"],
-    image: "https://drive.google.com/thumbnail?id=1v6XjUeTc3VOPkm4mf6Qj9OFiNfpeiils&sz=w800",
+    image: "assets/img/ydc/y5.jpg",
     gradient: ["#2a2d3a", "#0f1218"],
     stock: 3
   },
@@ -60,7 +60,7 @@ window.PRODUCTS = [
     price: 45049, oldPrice: null,
     short: "512GB / 16GB RAM / 15.6\". Laptop nueva con garantia de fabrica. Configuracion inicial y entrega lista para trabajar desde el dia uno.",
     specs: ["512GB SSD", "15.6\" FHD 2K 120HZ TOUCH", "16GB RAM DDR5-4800MHZ", "INTEL CORE I7-1355U 13VA GEN. 5.0GHZ", "WIFI 6", "BT 5.3", "WINDOWS 11"],
-    image: "https://drive.google.com/thumbnail?id=1v6XjUeTc3VOPkm4mf6Qj9OFiNfpeiils&sz=w800",
+    image: "assets/img/ydc/y1279.jpg",
     gradient: ["#2a2d3a", "#0f1218"],
     stock: 3
   },
@@ -74,7 +74,7 @@ window.PRODUCTS = [
     price: 3649, oldPrice: null,
     short: "Equipo de red original con garantia. Orientacion y configuracion incluidas para que funcione bien desde el principio.",
     specs: [],
-    image: "https://drive.google.com/thumbnail?id=1qFym8jKWW_zfp81UXQhBwFuorM30riP9&sz=w800",
+    image: "assets/img/ydc/y6.jpg",
     gradient: ["#1f4a6b", "#0a2540"],
     stock: 3
   },
@@ -88,7 +88,7 @@ window.PRODUCTS = [
     price: 3849, oldPrice: null,
     short: "Equipo de red original con garantia. Orientacion y configuracion incluidas para que funcione bien desde el principio.",
     specs: ["ANDROID"],
-    image: "https://drive.google.com/thumbnail?id=14jiJfendOirMbwXwWXurStPD-w-6B3fa&sz=w800",
+    image: "assets/img/ydc/y264.jpg",
     gradient: ["#1f4a6b", "#0a2540"],
     stock: 3
   },
@@ -102,7 +102,7 @@ window.PRODUCTS = [
     price: 4149, oldPrice: null,
     short: "Equipo de red original con garantia. Orientacion y configuracion incluidas para que funcione bien desde el principio.",
     specs: [],
-    image: "https://drive.google.com/thumbnail?id=1IHwr_RuIlODNsebTrEcFJY41OXZKBSiM&sz=w800",
+    image: "assets/img/ydc/y265.jpg",
     gradient: ["#1f4a6b", "#0a2540"],
     stock: 3
   },
@@ -116,7 +116,7 @@ window.PRODUCTS = [
     price: 3499, oldPrice: null,
     short: "Equipo de seguridad original con instalacion profesional y soporte continuo. Sin trabajos a medias.",
     specs: [],
-    image: "https://drive.google.com/thumbnail?id=12JIIiCmH7nfEMTKgyvBdOUelLUbfQAm8&sz=w800",
+    image: "assets/img/ydc/y8.jpg",
     gradient: ["#1a2f4a", "#0a1525"],
     stock: 3
   },
@@ -130,7 +130,7 @@ window.PRODUCTS = [
     price: 2599, oldPrice: null,
     short: "Accesorio original con garantia contra defecto de fabrica. Lo que pides es lo que recibes.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y17.jpg",
     gradient: ["#3a3a3a", "#1a1a1a"],
     stock: 3
   },
@@ -144,7 +144,7 @@ window.PRODUCTS = [
     price: 3099, oldPrice: null,
     short: "Accesorio original con garantia contra defecto de fabrica. Lo que pides es lo que recibes.",
     specs: ["COMPLETO"],
-    image: null,
+    image: "assets/img/ydc/y20.jpg",
     gradient: ["#3a3a3a", "#1a1a1a"],
     stock: 3
   },
@@ -158,7 +158,7 @@ window.PRODUCTS = [
     price: 3499, oldPrice: null,
     short: "Accesorio original con garantia contra defecto de fabrica. Lo que pides es lo que recibes.",
     specs: ["COMPLETO"],
-    image: null,
+    image: "assets/img/ydc/y21.jpg",
     gradient: ["#3a3a3a", "#1a1a1a"],
     stock: 3
   },
@@ -172,7 +172,7 @@ window.PRODUCTS = [
     price: 2399, oldPrice: null,
     short: "Accesorio original con garantia contra defecto de fabrica. Lo que pides es lo que recibes.",
     specs: ["AUDÍFONOS BLUETOOTH INALÁMBRICOS"],
-    image: null,
+    image: "assets/img/ydc/y22.jpg",
     gradient: ["#3a3a3a", "#1a1a1a"],
     stock: 3
   },
@@ -186,7 +186,7 @@ window.PRODUCTS = [
     price: 2899, oldPrice: null,
     short: "Equipo de red original con garantia. Orientacion y configuracion incluidas para que funcione bien desde el principio.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y23.jpg",
     gradient: ["#1f4a6b", "#0a2540"],
     stock: 3
   },
@@ -200,7 +200,7 @@ window.PRODUCTS = [
     price: 3099, oldPrice: null,
     short: "Equipo de red original con garantia. Orientacion y configuracion incluidas para que funcione bien desde el principio.",
     specs: ["LINKSYS"],
-    image: null,
+    image: "assets/img/ydc/y24.jpg",
     gradient: ["#1f4a6b", "#0a2540"],
     stock: 3
   },
@@ -214,7 +214,7 @@ window.PRODUCTS = [
     price: 20999, oldPrice: null,
     short: "Equipo de red original con garantia. Orientacion y configuracion incluidas para que funcione bien desde el principio.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y25.jpg",
     gradient: ["#1f4a6b", "#0a2540"],
     stock: 3
   },
@@ -228,7 +228,7 @@ window.PRODUCTS = [
     price: 6399, oldPrice: null,
     short: "32GB / 8GB RAM / 10.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["32GB", "10.1\" HD", "8GB RAM (3+5)", "4G LTE", "HACE LLAMADAS"],
-    image: "https://drive.google.com/thumbnail?id=1rwsov4-nVdvZRz4Zgg5k9m20FA_6HFpG&sz=w800",
+    image: "assets/img/ydc/y257.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -242,7 +242,7 @@ window.PRODUCTS = [
     price: 6799, oldPrice: null,
     short: "32GB / 3GB RAM / 10.3\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["32GB", "10.3\" HD+", "3GB RAM", "4G LTE"],
-    image: "https://drive.google.com/thumbnail?id=1aFzuibQ0EKmSQAbmp0sY-cWRuwQYSBq5&sz=w800",
+    image: "assets/img/ydc/y1292.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -256,7 +256,7 @@ window.PRODUCTS = [
     price: 6999, oldPrice: null,
     short: "32GB / 3GB RAM / 10.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["32GB", "10.1\"", "3GB RAM", "COVER", "4G LTE", "HACE LLAMADAS"],
-    image: null,
+    image: "assets/img/ydc/y223.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -270,7 +270,7 @@ window.PRODUCTS = [
     price: 7299, oldPrice: null,
     short: "32GB / 8GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["32GB", "10.1 HD", "8GB RAM", "3+5", "4G LTE", "HACE LLAMADAS", "COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL"],
-    image: null,
+    image: "assets/img/ydc/y26.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -284,7 +284,7 @@ window.PRODUCTS = [
     price: 8599, oldPrice: null,
     short: "128GB / 12GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["128GB", "10.1 HD", "12GB RAM", "6+6", "4G LTE", "HACE LLAMADAS", "COVER TIPO LIBRO + TECLADO + MOUSE + LAPIZ TACTIL"],
-    image: "https://drive.google.com/thumbnail?id=1_wkrzSPC0WBqewtWt6WQw96fG-4u045L&sz=w800",
+    image: "assets/img/ydc/y243.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -298,7 +298,7 @@ window.PRODUCTS = [
     price: 7299, oldPrice: null,
     short: "32GB / 3GB RAM / 10.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["32GB", "10.1\". 3GB RAM", "4G LTE", "HACE LLAMADAS", "TECLADO", "MOUSE", "COVER", "LAPIZ", "BASE"],
-    image: "https://drive.google.com/thumbnail?id=18tA09hHKHGoaWM6j6pnMYwFzLvFkSFwN&sz=w800",
+    image: "assets/img/ydc/y1286.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -312,7 +312,7 @@ window.PRODUCTS = [
     price: 7199, oldPrice: null,
     short: "64GB / 8GB RAM / 10.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["64GB", "10.1\" HD", "8GB RAM 3+5", "HACE LLAMADAS", "COVER TIPO LIBRO", "TERMINACIÓN EN METAL"],
-    image: null,
+    image: "assets/img/ydc/y27.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -326,7 +326,7 @@ window.PRODUCTS = [
     price: 7599, oldPrice: null,
     short: "64GB / 8GB RAM / 10.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["64GB", "10.1\" HD", "8GB RAM 3+5", "HACE LLAMADAS", "COVER TIPO LIBRO", "TERMINACIÓN EN METAL"],
-    image: null,
+    image: "assets/img/ydc/y28.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -340,7 +340,7 @@ window.PRODUCTS = [
     price: 10799, oldPrice: null,
     short: "128GB / 16GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["128GB", "11\". 16GB RAM 6+10", "4G LTE", "HACE LLAMADAS", "COVER + TECLADO + MOUSE", "8200 MAH"],
-    image: null,
+    image: "assets/img/ydc/y29.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -354,7 +354,7 @@ window.PRODUCTS = [
     price: 8799, oldPrice: null,
     short: "128GB / 8GB RAM / 8.7\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["128GB", "8.7\" 90HZ", "8GB RAM 4+4", "COVER"],
-    image: "https://drive.google.com/thumbnail?id=1RhH1eMZlW0oFF5VD8cEY60SM5MxYC1l8&sz=w800",
+    image: "assets/img/ydc/y1294.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -368,7 +368,7 @@ window.PRODUCTS = [
     price: 11099, oldPrice: null,
     short: "128GB / 4GB RAM / 9.7\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["128GB", "9.7\"", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1RV4fF0VL0-U6UB6n8EMVwdNmPfrF0oJs&sz=w800",
+    image: "assets/img/ydc/y220.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -382,7 +382,7 @@ window.PRODUCTS = [
     price: 12099, oldPrice: null,
     short: "128GB / 4GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["128GB", "11\"", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=17KV1H-2XXgA-v49upXGJYqkhhy-u1e5H&sz=w800",
+    image: "assets/img/ydc/y31.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -396,7 +396,7 @@ window.PRODUCTS = [
     price: 13099, oldPrice: null,
     short: "256GB / 4GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["256GB", "11\"", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=17KV1H-2XXgA-v49upXGJYqkhhy-u1e5H&sz=w800",
+    image: "assets/img/ydc/y1262.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -410,7 +410,7 @@ window.PRODUCTS = [
     price: 16099, oldPrice: null,
     short: "128GB / 6GB RAM / 12.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["128GB", "12.1\"", "6GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=12Oq-jUCkgP1OYSbj-auaWf7rzAbU6C_m&sz=w800",
+    image: "assets/img/ydc/y221.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -424,7 +424,7 @@ window.PRODUCTS = [
     price: 18299, oldPrice: null,
     short: "256GB / 8GB RAM / 12.1\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["256GB", "12.1\"", "8GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=12Oq-jUCkgP1OYSbj-auaWf7rzAbU6C_m&sz=w800",
+    image: "assets/img/ydc/y1263.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -438,7 +438,7 @@ window.PRODUCTS = [
     price: 10299, oldPrice: null,
     short: "64GB / 4GB RAM / 8.7\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
     specs: ["64GB", "8.7\"", "4GB RAM", "4G LTE", "HACE LLAMADAS"],
-    image: "https://drive.google.com/thumbnail?id=1lee6ni8exmGDBQwnspr2A-egVIeZozEQ&sz=w800",
+    image: "assets/img/ydc/y1264.jpg",
     gradient: ["#1f3a4a", "#0a1a25"],
     stock: 3
   },
@@ -452,7 +452,7 @@ window.PRODUCTS = [
     price: 3399, oldPrice: null,
     short: "16GB / 2GB RAM / 5.5\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["16GB", "5.5\"", "2GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1eqMVKpIvuSv43_7uu-i5z3iN2SjOtf2Y&sz=w800",
+    image: "assets/img/ydc/y241.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -466,7 +466,7 @@ window.PRODUCTS = [
     price: 4149, oldPrice: null,
     short: "32GB / 3GB RAM / 5.5\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["32GB", "5.5\"", "3GB RAM"],
-    image: null,
+    image: "assets/img/ydc/y40.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -480,7 +480,7 @@ window.PRODUCTS = [
     price: 5049, oldPrice: null,
     short: "32GB / 4GB RAM / 6.745\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["32GB", "6.745\"", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1wsDNwXzW2XNPtVnNexP-8epZ64I5DT23&sz=w800",
+    image: "assets/img/ydc/y261.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -494,7 +494,7 @@ window.PRODUCTS = [
     price: 6699, oldPrice: null,
     short: "128GB / 4GB RAM / 6.8\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.8\" HD", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1I5jNxSgJ8NwXxJAZSfuycQXK0OairyT1&sz=w800",
+    image: "assets/img/ydc/y228.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -508,7 +508,7 @@ window.PRODUCTS = [
     price: 7599, oldPrice: null,
     short: "128GB / 12GB RAM / 6.75\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.75\" 120 HZ", "12GB RAM 3+9 + HANDFREE BLUETOOTH"],
-    image: null,
+    image: "assets/img/ydc/y45.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -522,7 +522,7 @@ window.PRODUCTS = [
     price: 8599, oldPrice: null,
     short: "256GB / 12GB RAM / 6.75\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.75\" 120 HZ", "12GB RAM 3+9 + HANDFREE BLUETOOTH"],
-    image: null,
+    image: "assets/img/ydc/y46.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -536,7 +536,7 @@ window.PRODUCTS = [
     price: 6599, oldPrice: null,
     short: "64GB / 4GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.6\" HD+", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1CQpJnQeVniVAyr888gADuOvbLcyzO1Hy&sz=w800",
+    image: "assets/img/ydc/y47.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -550,7 +550,7 @@ window.PRODUCTS = [
     price: 5699, oldPrice: null,
     short: "32GB / 4GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["32GB", "6.6\" HD+", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1bOKBAnLMK-omophvAWv4-piwErx9IMr3&sz=w800",
+    image: "assets/img/ydc/y240.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -564,7 +564,7 @@ window.PRODUCTS = [
     price: 6899, oldPrice: null,
     short: "64GB / 8GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.6\" HD+", "8GB RAM 4+4 + AUD. INALÁMBRICO"],
-    image: "https://drive.google.com/thumbnail?id=1imarwlTNebWZ9fnYxqIDjeopQTCw8zt5&sz=w800",
+    image: "assets/img/ydc/y48.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -578,7 +578,21 @@ window.PRODUCTS = [
     price: 7749, oldPrice: null,
     short: "128GB / 8GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.6\" HD+", "8GB RAM 4+4 + AUD. INALÁMBRICO"],
-    image: null,
+    image: "assets/img/ydc/y49.jpg",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 1276,
+    slug: "m-horse-m18-pro-max-4g-128gb-6-8-hd-12gb-ram-aud",
+    category: "celulares",
+    brand: "M-HORSE",
+    name: "M18 PRO MAX+ 4G",
+    variant: "128GB, 6.8 HD+ 12GB RAM, + AUD. INALÁMBRICO",
+    price: 8099, oldPrice: null,
+    short: "128GB / 12GB RAM. Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["128GB", "6.8 HD+ 12GB RAM", "+ AUD. INALÁMBRICO"],
+    image: "assets/img/ydc/y1276.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -592,7 +606,7 @@ window.PRODUCTS = [
     price: 5699, oldPrice: null,
     short: "32GB / 4GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["32GB", "6.6\" HD+", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1Up8pRXJhgC_YjfiEb-GdM-8NsYD5GeD6&sz=w800",
+    image: "assets/img/ydc/y224.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -606,7 +620,7 @@ window.PRODUCTS = [
     price: 6899, oldPrice: null,
     short: "64GB / 8GB RAM. Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.8 HD+", "8GB RAM 4+4 + AUD. INALÁMBRICO"],
-    image: null,
+    image: "assets/img/ydc/y50.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -620,7 +634,7 @@ window.PRODUCTS = [
     price: 7699, oldPrice: null,
     short: "128GB / 8GB RAM. Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.8 HD+", "8GB RAM 4+4 + AUD. INALÁMBRICO"],
-    image: null,
+    image: "assets/img/ydc/y51.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -634,7 +648,7 @@ window.PRODUCTS = [
     price: 5799, oldPrice: null,
     short: "64GB / 6GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.6\"", "6GB RAM 2+4"],
-    image: null,
+    image: "assets/img/ydc/y52.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -648,7 +662,7 @@ window.PRODUCTS = [
     price: 6599, oldPrice: null,
     short: "64GB / 6GB RAM / 6.56\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.56\" 120HZ", "6GB RAM 2+4"],
-    image: "https://drive.google.com/thumbnail?id=1l2sgkJ5kmbqV9wHFg_GeL_k_Ci-M6Pp2&sz=w800",
+    image: "assets/img/ydc/y232.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -662,7 +676,7 @@ window.PRODUCTS = [
     price: 7099, oldPrice: null,
     short: "128GB / 10GB RAM / 6.56\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.56\" 120HZ", "10GB RAM 4+6"],
-    image: "https://drive.google.com/thumbnail?id=1l2sgkJ5kmbqV9wHFg_GeL_k_Ci-M6Pp2&sz=w800",
+    image: "assets/img/ydc/y233.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -676,7 +690,7 @@ window.PRODUCTS = [
     price: 7599, oldPrice: null,
     short: "256GB / 12GB RAM / 6.56\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.56\" 120HZ", "12GB RAM 4+8"],
-    image: "https://drive.google.com/thumbnail?id=1l2sgkJ5kmbqV9wHFg_GeL_k_Ci-M6Pp2&sz=w800",
+    image: "assets/img/ydc/y234.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -690,7 +704,7 @@ window.PRODUCTS = [
     price: 6949, oldPrice: null,
     short: "64GB / 8GB RAM / 6.56\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.56\" HD+ 90HZ", "8GB RAM 3+5"],
-    image: "https://drive.google.com/thumbnail?id=1gFXTaIxELrUHLctUgBI6BUuWxQ_1pkeQ&sz=w800",
+    image: "assets/img/ydc/y258.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -704,7 +718,7 @@ window.PRODUCTS = [
     price: 7699, oldPrice: null,
     short: "128GB / 12GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" 90HZ", "12GB RAM 4+8", "50MP"],
-    image: null,
+    image: "assets/img/ydc/y56.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -718,7 +732,7 @@ window.PRODUCTS = [
     price: 6799, oldPrice: null,
     short: "64GB / 6GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.52\"", "6GB RAM 2+4"],
-    image: "https://drive.google.com/thumbnail?id=1pxKEJoGOPW3mkNNv5XArMO4TathyS6g-&sz=w800",
+    image: "assets/img/ydc/y1293.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -732,7 +746,7 @@ window.PRODUCTS = [
     price: 7099, oldPrice: null,
     short: "64GB / 6GB RAM / 6.75\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.75\" 90HZ", "6GB RAM 2+4"],
-    image: null,
+    image: "assets/img/ydc/y58.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -746,7 +760,7 @@ window.PRODUCTS = [
     price: 8099, oldPrice: null,
     short: "128GB / 12GB RAM / 6.75\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.75\" HD+", "12GB RAM 4+8"],
-    image: "https://drive.google.com/thumbnail?id=1G32WZ7OWZ_GMIIf0kc58rnWSNDQ11-pD&sz=w800",
+    image: "assets/img/ydc/y59.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -760,7 +774,7 @@ window.PRODUCTS = [
     price: 8399, oldPrice: null,
     short: "128GB / 12GB RAM / 6.75\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.75\" HD+", "12GB RAM 4+8", "50MP"],
-    image: null,
+    image: "assets/img/ydc/y60.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -774,7 +788,7 @@ window.PRODUCTS = [
     price: 8499, oldPrice: null,
     short: "256GB / 14GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.6\" 90HZ", "14GB RAM 4+10", "50MP"],
-    image: "https://drive.google.com/thumbnail?id=1a3AJ0sVRQNlUUgGODEgUZLDm7OlCh3Lo&sz=w800",
+    image: "assets/img/ydc/y61.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -788,7 +802,7 @@ window.PRODUCTS = [
     price: 9599, oldPrice: null,
     short: "256GB / 14GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.9\" 120HZ", "14GB RAM 4+10", "6000 MAH"],
-    image: null,
+    image: "assets/img/ydc/y62.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -802,7 +816,7 @@ window.PRODUCTS = [
     price: 12099, oldPrice: null,
     short: "256GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.88\" FHD+ 120HZ", "16GB RAM 8+8", "PANT", "TRAS. 1.72\""],
-    image: null,
+    image: "assets/img/ydc/y72.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -816,7 +830,7 @@ window.PRODUCTS = [
     price: 8499, oldPrice: null,
     short: "256GB / 4GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB. 6.52\"", "4GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1kahMHl0iEjaDwfQjbeYb6ak63XMbiSRY&sz=w800",
+    image: "assets/img/ydc/y248.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -830,7 +844,7 @@ window.PRODUCTS = [
     price: 7599, oldPrice: null,
     short: "64GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.52\"", "16GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1iCvbZrYPKQdkA1IoshjKDD1Ra25VP7Hc&sz=w800",
+    image: "assets/img/ydc/y1265.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -844,7 +858,7 @@ window.PRODUCTS = [
     price: 10999, oldPrice: null,
     short: "256GB / 24GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.9\"", "24GB RAM 6+18"],
-    image: "https://drive.google.com/thumbnail?id=1HzwP4S0XOaOmP3vCvkkc8HL81VTKfp8G&sz=w800",
+    image: "assets/img/ydc/y1275.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -858,7 +872,7 @@ window.PRODUCTS = [
     price: 8499, oldPrice: null,
     short: "128GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.88\". 16GB RAM 4+12"],
-    image: null,
+    image: "assets/img/ydc/y82.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -872,7 +886,7 @@ window.PRODUCTS = [
     price: 8499, oldPrice: null,
     short: "128GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.88\". 16GB RAM 4+12"],
-    image: null,
+    image: "assets/img/ydc/y83.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -886,7 +900,7 @@ window.PRODUCTS = [
     price: 8999, oldPrice: null,
     short: "128GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.88\". 16GB RAM 4+12", "DOBLE PANTALLA"],
-    image: null,
+    image: "assets/img/ydc/y85.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -900,7 +914,7 @@ window.PRODUCTS = [
     price: 10999, oldPrice: null,
     short: "256GB / 24GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.88\"", "24GB RAM 6+18", "DOBLE PANTALLA"],
-    image: "https://drive.google.com/thumbnail?id=1xjJ6ojLlstSJ3oXmIoEq4TJC4FST-T_T&sz=w800",
+    image: "assets/img/ydc/y1285.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -914,7 +928,7 @@ window.PRODUCTS = [
     price: 10599, oldPrice: null,
     short: "256GB / 24GB RAM / 7.2\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "7.2\"", "24GB RAM 8+16"],
-    image: "https://drive.google.com/thumbnail?id=1IU50WV6tNt6HhzkjpIF-Bn3vSmfrBS8I&sz=w800",
+    image: "assets/img/ydc/y1273.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -928,7 +942,7 @@ window.PRODUCTS = [
     price: 9399, oldPrice: null,
     short: "64GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.52\"", "16GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1q6F7Idlpo1slBHkiqM8YKfnWw20J7P0M&sz=w800",
+    image: "assets/img/ydc/y262.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -942,7 +956,7 @@ window.PRODUCTS = [
     price: 10799, oldPrice: null,
     short: "128GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.52\"", "16GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1eUk9qwCH8Vxd40lv06ipyMQrMRR7zlAQ&sz=w800",
+    image: "assets/img/ydc/y96.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -956,7 +970,7 @@ window.PRODUCTS = [
     price: 12299, oldPrice: null,
     short: "256GB / 24GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.52\"", "24GB RAM 8+16"],
-    image: "https://drive.google.com/thumbnail?id=1eUk9qwCH8Vxd40lv06ipyMQrMRR7zlAQ&sz=w800",
+    image: "assets/img/ydc/y1261.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -970,7 +984,21 @@ window.PRODUCTS = [
     price: 10999, oldPrice: null,
     short: "128GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.52\"", "16GB RAM 4+16"],
-    image: null,
+    image: "assets/img/ydc/y97.jpg",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 98,
+    slug: "oukitel-g7-256gb-6-52-24gb-ram-8-16",
+    category: "celulares",
+    brand: "OUKITEL",
+    name: "G7",
+    variant: "256GB, 6.52\", 24GB RAM 8+16",
+    price: 12399, oldPrice: null,
+    short: "256GB / 24GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["256GB", "6.52\"", "24GB RAM 8+16"],
+    image: "assets/img/ydc/y98.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -984,7 +1012,7 @@ window.PRODUCTS = [
     price: 11199, oldPrice: null,
     short: "128GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.52\"", "16GB RAM 4+12", "INCL. BOCINA Y LINTERNA"],
-    image: null,
+    image: "assets/img/ydc/y100.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -998,7 +1026,7 @@ window.PRODUCTS = [
     price: 13299, oldPrice: null,
     short: "256GB / 24GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.52\"", "24GB RAM 8+16", "INCL. BOCINA Y LINTERNA"],
-    image: null,
+    image: "assets/img/ydc/y101.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1012,7 +1040,7 @@ window.PRODUCTS = [
     price: 19699, oldPrice: null,
     short: "512GB / 48GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.6\" FHD+ 120HZ", "48GB RAM 16+32", "11000MAH"],
-    image: "https://drive.google.com/thumbnail?id=1DmNQSyq3din4WygO6U8pHVfTCpKHYoJy&sz=w800",
+    image: "assets/img/ydc/y106.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1026,7 +1054,7 @@ window.PRODUCTS = [
     price: 23799, oldPrice: null,
     short: "512GB / 48GB RAM / 7.2\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "7.2\" 120HZ", "48GB RAM 12+36", "108MP", "10000 MAH"],
-    image: null,
+    image: "assets/img/ydc/y110.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1040,7 +1068,7 @@ window.PRODUCTS = [
     price: 11699, oldPrice: null,
     short: "256GB / 24GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.7\"", "24GB RAM 6+18"],
-    image: "https://drive.google.com/thumbnail?id=14Z7k6eZU_zjC4ZUv0hYno2E1iUX1xlL3&sz=w800",
+    image: "assets/img/ydc/y1284.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1054,7 +1082,7 @@ window.PRODUCTS = [
     price: 20899, oldPrice: null,
     short: "512GB / 36GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.88\" FHD 120HZ", "36GB RAM", "8000 MAH"],
-    image: "https://drive.google.com/thumbnail?id=1KUjYwYfLhkgSSbXT6xAzr3bA13l2p5_0&sz=w800",
+    image: "assets/img/ydc/y231.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1068,7 +1096,7 @@ window.PRODUCTS = [
     price: 24299, oldPrice: null,
     short: "512GB / 36GB RAM / 6.78\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.78\" 120HZ", "36GB RAM 12+24", "INCL. RELOJ-AUDIFONO-LINTERNA ADAPTABLE"],
-    image: "https://drive.google.com/thumbnail?id=1WbZTna9Oga--qGHgHXWYv2HRp2NQynoW&sz=w800",
+    image: "assets/img/ydc/y111.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1082,7 +1110,7 @@ window.PRODUCTS = [
     price: 33799, oldPrice: null,
     short: "1TB / 72GB RAM / 6.78\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["1TB \"1000GB\"", "6.78\" 120HZ", "72GB RAM 24+48", "INCL. RELOJ-AUDIFONO ADAPTABLE"],
-    image: null,
+    image: "assets/img/ydc/y112.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1096,7 +1124,7 @@ window.PRODUCTS = [
     price: 39219, oldPrice: null,
     short: "512GB / 36GB RAM / 6.8\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.8\" 120HZ", "36GB RAM 12+24", "200MP", "33000 LINTERNA Y PROYECTOR"],
-    image: null,
+    image: "assets/img/ydc/y113.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1110,7 +1138,7 @@ window.PRODUCTS = [
     price: 6099, oldPrice: null,
     short: "32GB / 6GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["32GB", "6.6\" 90HZ", "6GB RAM 3+3"],
-    image: "https://drive.google.com/thumbnail?id=16GgABPzDZM5AyInPYmIChin4MoKY9W7G&sz=w800",
+    image: "assets/img/ydc/y1267.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1124,7 +1152,7 @@ window.PRODUCTS = [
     price: 6599, oldPrice: null,
     short: "64GB / 8GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.6\" 90HZ", "8GB RAM 3+5"],
-    image: null,
+    image: "assets/img/ydc/y115.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1138,7 +1166,7 @@ window.PRODUCTS = [
     price: 6799, oldPrice: null,
     short: "64GB / 8GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.6\" 90HZ", "8GB RAM 3+5"],
-    image: "https://drive.google.com/thumbnail?id=1TGKoLnWIwy50Ooanah_DlBJzShbUEqmX&sz=w800",
+    image: "assets/img/ydc/y235.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1152,7 +1180,7 @@ window.PRODUCTS = [
     price: 7599, oldPrice: null,
     short: "64GB / 8GB RAM / 6.75\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.75\" 120HZ", "8GB RAM 3+5", "IP65"],
-    image: "https://drive.google.com/thumbnail?id=16I3HDcUjZ52nj-CtBDKIVvmcVzW9ogYL&sz=w800",
+    image: "assets/img/ydc/y117.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1166,7 +1194,7 @@ window.PRODUCTS = [
     price: 8099, oldPrice: null,
     short: "128GB / 8GB RAM / 6.75\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.75\" 120HZ", "8GB RAM 3+5", "IP65"],
-    image: null,
+    image: "assets/img/ydc/y118.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1180,7 +1208,7 @@ window.PRODUCTS = [
     price: 16799, oldPrice: null,
     short: "256GB / 18GB RAM / 6.78\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.78\" 120HZ", "18GB RAM 6+12"],
-    image: null,
+    image: "assets/img/ydc/y122.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1194,7 +1222,7 @@ window.PRODUCTS = [
     price: 25499, oldPrice: null,
     short: "256GB / 16GB RAM / 6.78\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.78\" AMOLED 144HZ", "16GB RAM 8+8. PANEL LED TRASERO"],
-    image: "https://drive.google.com/thumbnail?id=1JkwbgF4B0QC48-4OP3lsS1PDBIQ7fhMi&sz=w800",
+    image: "assets/img/ydc/y123.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1208,7 +1236,7 @@ window.PRODUCTS = [
     price: 7399, oldPrice: null,
     short: "64GB / 4GB RAM / 6.5\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.5\" 90HZ", "4GB RAM", "50MP", "SNAPDRAGON"],
-    image: "https://drive.google.com/thumbnail?id=10bn5bdkghzUb_KKq1fUnXY0NdddMfQMK&sz=w800",
+    image: "assets/img/ydc/y253.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1222,7 +1250,7 @@ window.PRODUCTS = [
     price: 10499, oldPrice: null,
     short: "512GB / 12GB RAM / 6.72\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.72\" 120HZ", "12GB RAM 4+8", "50MP", "5200MAH"],
-    image: "https://drive.google.com/thumbnail?id=1plLI16sduuOmQxl-v001pmZ1gJ2eyvEu&sz=w800",
+    image: "assets/img/ydc/y1290.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1236,7 +1264,7 @@ window.PRODUCTS = [
     price: 10799, oldPrice: null,
     short: "128GB / 12GB RAM / 6.72\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.72\" FHD+", "12GB RAM 4+8", "50MP SONY LYTIA 600"],
-    image: "https://drive.google.com/thumbnail?id=16TMLgvr9xbYwBn24DUgjytskh5FnTSvM&sz=w800",
+    image: "assets/img/ydc/y254.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1250,7 +1278,7 @@ window.PRODUCTS = [
     price: 12799, oldPrice: null,
     short: "256GB / 12GB RAM / 6.72\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.72\" FHD+", "12GB RAM 4+8", "50MP SONY LYTIA 600"],
-    image: "https://drive.google.com/thumbnail?id=16TMLgvr9xbYwBn24DUgjytskh5FnTSvM&sz=w800",
+    image: "assets/img/ydc/y255.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1264,7 +1292,7 @@ window.PRODUCTS = [
     price: 16299, oldPrice: null,
     short: "256GB / 12GB RAM. Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.78 AMOLED 120HZ", "12GB RAM 4+8", "50MP SENSOR SONY LYTIA"],
-    image: "https://drive.google.com/thumbnail?id=1D2W_NwL_PSVTbqaD4jg40uDDaQ-OZ8m3&sz=w800",
+    image: "assets/img/ydc/y269.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1278,7 +1306,7 @@ window.PRODUCTS = [
     price: 16299, oldPrice: null,
     short: "256GB / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.67\" P-OLED 120HZ", "6", "720 MAH"],
-    image: "https://drive.google.com/thumbnail?id=162G-alJsgTFQTzpKsA9jclFGcghShDIA&sz=w800",
+    image: "assets/img/ydc/y272.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1292,7 +1320,7 @@ window.PRODUCTS = [
     price: 18999, oldPrice: null,
     short: "256GB / 16GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.7\" AMOLED 120HZ", "16GB RAM 8+8", "108MP SENSOR SONY LYTIA"],
-    image: "https://drive.google.com/thumbnail?id=1oj9xaVVks350PwDgtAOfhn9lQl72-2EO&sz=w800",
+    image: "assets/img/ydc/y270.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1306,7 +1334,7 @@ window.PRODUCTS = [
     price: 18999, oldPrice: null,
     short: "512GB / 24GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.67\" P-OLED 120HZ", "24GB RAM 12+12"],
-    image: "https://drive.google.com/thumbnail?id=1cz3hUjq8RoeuoOd7Vs-ohFJGy8djwHuj&sz=w800",
+    image: "assets/img/ydc/y271.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1320,7 +1348,7 @@ window.PRODUCTS = [
     price: 17999, oldPrice: null,
     short: "256GB / 16GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.67\" 120HZ", "16GB RAM 8+8"],
-    image: null,
+    image: "assets/img/ydc/y136.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1334,7 +1362,7 @@ window.PRODUCTS = [
     price: 24299, oldPrice: null,
     short: "256GB / 16GB RAM / 6.78\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.78\" AMOLED 144HZ", "16GB RAM 8+8"],
-    image: null,
+    image: "assets/img/ydc/y137.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1348,7 +1376,7 @@ window.PRODUCTS = [
     price: 4599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y139.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1362,7 +1390,7 @@ window.PRODUCTS = [
     price: 5599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y140.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1376,7 +1404,7 @@ window.PRODUCTS = [
     price: 4599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: "https://drive.google.com/thumbnail?id=1cnWbGghnxLczC4pPuCaGBoXXpJCKY-Gb&sz=w800",
+    image: "assets/img/ydc/y1266.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1390,7 +1418,7 @@ window.PRODUCTS = [
     price: 3399, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: "https://drive.google.com/thumbnail?id=1Lw-b9r-x1aweWFW6PxByUKA7L0SetlrD&sz=w800",
+    image: "assets/img/ydc/y144.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1404,7 +1432,7 @@ window.PRODUCTS = [
     price: 4799, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y145.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1418,7 +1446,7 @@ window.PRODUCTS = [
     price: 5599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: "https://drive.google.com/thumbnail?id=1CiVWRaiJ9DBtKIio2PZTZryTtSZFvS7C&sz=w800",
+    image: "assets/img/ydc/y259.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1432,7 +1460,7 @@ window.PRODUCTS = [
     price: 5099, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["IP67 WATERPROOF", "ALTAVOZ BT"],
-    image: "https://drive.google.com/thumbnail?id=1fwS17niUG-ve2PdSBPlbuDdcFpYw7ee2&sz=w800",
+    image: "assets/img/ydc/y146.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1446,7 +1474,7 @@ window.PRODUCTS = [
     price: 7599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y147.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1460,7 +1488,7 @@ window.PRODUCTS = [
     price: 10099, oldPrice: null,
     short: "256GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.88\"", "16GB RAM 8+8"],
-    image: "https://drive.google.com/thumbnail?id=1V8P3z_P_jhxmMafYjnNefBY4pi787I9Q&sz=w800",
+    image: "assets/img/ydc/y1288.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1474,7 +1502,7 @@ window.PRODUCTS = [
     price: 11299, oldPrice: null,
     short: "128GB / 8GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.9\"  FHD+ 120HZ", "8GB RAM 4+4", "7500MAH"],
-    image: "https://drive.google.com/thumbnail?id=12WXpj2yLrWPECWNpXSTg6eFlZs8LzZBl&sz=w800",
+    image: "assets/img/ydc/y219.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1488,7 +1516,7 @@ window.PRODUCTS = [
     price: 24499, oldPrice: null,
     short: "512GB / 16GB RAM / 6.83\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.83\" AMOLED 120HZ", "16GB RAM 8+8", "8340 MAH BATERIA"],
-    image: "https://drive.google.com/thumbnail?id=1FXIbLds_ek7UBKNgHb68GIv_KQFiFwM5&sz=w800",
+    image: "assets/img/ydc/y1281.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1502,7 +1530,7 @@ window.PRODUCTS = [
     price: 29999, oldPrice: null,
     short: "512GB / 16GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.67\" AMOLED 120HZ", "16GB RAM 8+8", "200MP", "9210 MAH BATERIA"],
-    image: "https://drive.google.com/thumbnail?id=1vpllYxr5EB7zXo969rDQddlJB-dKw_TI&sz=w800",
+    image: "assets/img/ydc/y1282.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1516,7 +1544,7 @@ window.PRODUCTS = [
     price: 34999, oldPrice: null,
     short: "512GB / 24GB RAM / 6.59\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.59\" AMOLED 120HZ", "24GB RAM 12+12", "6210 MAH", "SNAPDRAGON 8 ELITE"],
-    image: "https://drive.google.com/thumbnail?id=1UjVLTpgST-tPcI1LDgbqyDMwAuyCtICC&sz=w800",
+    image: "assets/img/ydc/y1283.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1530,7 +1558,7 @@ window.PRODUCTS = [
     price: 4599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y168.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1544,7 +1572,7 @@ window.PRODUCTS = [
     price: 4099, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y169.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1558,7 +1586,7 @@ window.PRODUCTS = [
     price: 5099, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["BOCINA BLUETOOTH"],
-    image: null,
+    image: "assets/img/ydc/y170.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1572,7 +1600,7 @@ window.PRODUCTS = [
     price: 7299, oldPrice: null,
     short: "64GB / 6GB RAM / 6.74\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.74\" 90HZ", "6GB RAM 3+3"],
-    image: null,
+    image: "assets/img/ydc/y171.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1586,7 +1614,7 @@ window.PRODUCTS = [
     price: 8799, oldPrice: null,
     short: "128GB / 8GB RAM / 6.74\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.74\" 90HZ", "8GB RAM 4+4"],
-    image: "https://drive.google.com/thumbnail?id=1bmN1EZS4vkENX0xBirw20Z1Z_4puWRK5&sz=w800",
+    image: "assets/img/ydc/y173.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1600,7 +1628,7 @@ window.PRODUCTS = [
     price: 11599, oldPrice: null,
     short: "128GB / 8GB RAM / 6.61\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.61\" 120HZ", "8GB RAM 4+4"],
-    image: "https://drive.google.com/thumbnail?id=1TdIz0VC0ZFjkzip6VHimlgDy02sC1K5H&sz=w800",
+    image: "assets/img/ydc/y266.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1614,7 +1642,7 @@ window.PRODUCTS = [
     price: 14099, oldPrice: null,
     short: "256GB / 8GB RAM / 6.61\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.61\" 120HZ", "8GB RAM 4+4"],
-    image: "https://drive.google.com/thumbnail?id=1TdIz0VC0ZFjkzip6VHimlgDy02sC1K5H&sz=w800",
+    image: "assets/img/ydc/y267.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1628,7 +1656,7 @@ window.PRODUCTS = [
     price: 20799, oldPrice: null,
     short: "256GB / 12GB RAM / 6.87\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.87\" 120HZ", "12GB RAM 6+6"],
-    image: "https://drive.google.com/thumbnail?id=18v4GMl-CqH1m52Ayu1Tn1gJzzvdG2gRX&sz=w800",
+    image: "assets/img/ydc/y268.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1642,7 +1670,7 @@ window.PRODUCTS = [
     price: 22799, oldPrice: null,
     short: "256GB / 16GB RAM / 6.79\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.79\" AMOLED 120HZ", "16GB RAM 8+8", "108MP", "8", "300 MAH"],
-    image: "https://drive.google.com/thumbnail?id=1lOyYtIYtTFXyfaAQ3y8-GqYEuiuRSq2m&sz=w800",
+    image: "assets/img/ydc/y177.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1656,7 +1684,7 @@ window.PRODUCTS = [
     price: 3599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y179.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1670,7 +1698,7 @@ window.PRODUCTS = [
     price: 7599, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
-    image: null,
+    image: "assets/img/ydc/y180.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1684,7 +1712,7 @@ window.PRODUCTS = [
     price: 8599, oldPrice: null,
     short: "64GB / 4GB RAM. Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.7 90HZ", "4GB RAM", "50MP"],
-    image: "https://drive.google.com/thumbnail?id=1Swc1l3VyMef2QL4QUccFvnHDdgCKJaVY&sz=w800",
+    image: "assets/img/ydc/y1274.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1698,7 +1726,7 @@ window.PRODUCTS = [
     price: 8999, oldPrice: null,
     short: "64GB / 4GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.7\" HD+ 90HZ", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=15U5wAqmtgHpSxpR8PdgKqJWVO2cBeKID&sz=w800",
+    image: "assets/img/ydc/y1277.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1712,7 +1740,7 @@ window.PRODUCTS = [
     price: 10099, oldPrice: null,
     short: "128GB / 4GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" AMOLED 90HZ", "4GB RAM"],
-    image: null,
+    image: "assets/img/ydc/y183.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1726,7 +1754,7 @@ window.PRODUCTS = [
     price: 11099, oldPrice: null,
     short: "128GB / 4GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" AMOLED 90HZ", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1JuylII65MXOqcq6iqnmaMIb5ZaFKpkv7&sz=w800",
+    image: "assets/img/ydc/y184.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1740,7 +1768,7 @@ window.PRODUCTS = [
     price: 20799, oldPrice: null,
     short: "256GB / 8GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.7\" AMOLED 120HZ", "8GB RAM"],
-    image: null,
+    image: "assets/img/ydc/y188.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1754,7 +1782,7 @@ window.PRODUCTS = [
     price: 20499, oldPrice: null,
     short: "128GB / 6GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" AMOLED 120HZ", "6GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1I7ceXstnV95ewFXjT1YVWVuKDMxPKpGZ&sz=w800",
+    image: "assets/img/ydc/y236.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1768,7 +1796,7 @@ window.PRODUCTS = [
     price: 23499, oldPrice: null,
     short: "256GB / 8GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.7\" AMOLED 120HZ", "8GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1I7ceXstnV95ewFXjT1YVWVuKDMxPKpGZ&sz=w800",
+    image: "assets/img/ydc/y189.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1782,7 +1810,7 @@ window.PRODUCTS = [
     price: 25499, oldPrice: null,
     short: "128GB / 8GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" AMOLED 120HZ", "8GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1AKQvmM4KJeyRNVP4nqrRwEXS5pYzjp22&sz=w800",
+    image: "assets/img/ydc/y239.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1796,7 +1824,7 @@ window.PRODUCTS = [
     price: 100699, oldPrice: null,
     short: "512GB / 12GB RAM / 7.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "7.6\" AMOLED 2X", "12GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1jwoinZXsk_B1btoX--aiSWCOqxiTczWV&sz=w800",
+    image: "assets/img/ydc/y217.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1810,7 +1838,7 @@ window.PRODUCTS = [
     price: 17999, oldPrice: null,
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["GRADO A"],
-    image: null,
+    image: "assets/img/ydc/y195.jpg",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
