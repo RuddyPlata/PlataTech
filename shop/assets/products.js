@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-07 08:01:04 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-09 08:00:13 -0400";
 
 window.PRODUCTS = [
   {
@@ -345,6 +345,20 @@ window.PRODUCTS = [
     stock: 3
   },
   {
+    id: 1294,
+    slug: "honor-pad-x7-128gb-8-7-90hz-8gb-ram-4-4",
+    category: "tablets",
+    brand: "HONOR",
+    name: "HONOR PAD X7",
+    variant: "128GB, 8.7\" 90HZ, 8GB RAM 4+4, COVER",
+    price: 8799, oldPrice: null,
+    short: "128GB / 8GB RAM / 8.7\". Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
+    specs: ["128GB", "8.7\" 90HZ", "8GB RAM 4+4", "COVER"],
+    image: "https://drive.google.com/thumbnail?id=1RhH1eMZlW0oFF5VD8cEY60SM5MxYC1l8&sz=w800",
+    gradient: ["#1f3a4a", "#0a1a25"],
+    stock: 3
+  },
+  {
     id: 220,
     slug: "xiaomi-redmi-pad-2-128gb-9-7-4gb-ram",
     category: "tablets",
@@ -565,20 +579,6 @@ window.PRODUCTS = [
     short: "128GB / 8GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.6\" HD+", "8GB RAM 4+4 + AUD. INALÁMBRICO"],
     image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 1270,
-    slug: "m-horse-m18-pro-max-4g-64gb-6-8-hd-8gb-ram-aud",
-    category: "celulares",
-    brand: "M-HORSE",
-    name: "M18 PRO MAX 4G",
-    variant: "64GB, 6.8 HD+ 8GB RAM, + AUD. INALÁMBRICO",
-    price: 7299, oldPrice: null,
-    short: "64GB / 8GB RAM. Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["64GB", "6.8 HD+ 8GB RAM", "+ AUD. INALÁMBRICO"],
-    image: "https://drive.google.com/thumbnail?id=1JimfC87V_68JLwm0dpUh85n_erNLnOFu&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -933,20 +933,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 1269,
-    slug: "oukitel-g6-64gb-6-52-16gb-ram-4-12",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "G6",
-    variant: "64GB, 6.52\", 16GB RAM 4+12",
-    price: 9499, oldPrice: null,
-    short: "64GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["64GB", "6.52\"", "16GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1eUk9qwCH8Vxd40lv06ipyMQrMRR7zlAQ&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 96,
     slug: "oukitel-g6-128gb-6-52-16gb-ram-4-12",
     category: "celulares",
@@ -984,20 +970,6 @@ window.PRODUCTS = [
     price: 10999, oldPrice: null,
     short: "128GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.52\"", "16GB RAM 4+16"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 98,
-    slug: "oukitel-g7-256gb-6-52-24gb-ram-8-16",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "G7",
-    variant: "256GB, 6.52\", 24GB RAM 8+16",
-    price: 12399, oldPrice: null,
-    short: "256GB / 24GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.52\"", "24GB RAM 8+16"],
     image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
@@ -1237,6 +1209,20 @@ window.PRODUCTS = [
     short: "64GB / 4GB RAM / 6.5\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.5\" 90HZ", "4GB RAM", "50MP", "SNAPDRAGON"],
     image: "https://drive.google.com/thumbnail?id=10bn5bdkghzUb_KKq1fUnXY0NdddMfQMK&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 1290,
+    slug: "motorola-moto-g15-512gb-6-72-120hz-12gb-ram-4",
+    category: "celulares",
+    brand: "MOTOROLA",
+    name: "MOTO G15",
+    variant: "512GB, 6.72\" 120HZ, 12GB RAM 4+8, 50MP, 5200MAH",
+    price: 10499, oldPrice: null,
+    short: "512GB / 12GB RAM / 6.72\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["512GB", "6.72\" 120HZ", "12GB RAM 4+8", "50MP", "5200MAH"],
+    image: "https://drive.google.com/thumbnail?id=1plLI16sduuOmQxl-v001pmZ1gJ2eyvEu&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1493,48 +1479,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 226,
-    slug: "xiaomi-redmi-17-256gb-6-9-fhd-120hz-8gb-r",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "REDMI 17",
-    variant: "256GB, 6.9\"  FHD+ 120HZ, 8GB RAM 4+4, 7500MAH",
-    price: 12799, oldPrice: null,
-    short: "256GB / 8GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.9\"  FHD+ 120HZ", "8GB RAM 4+4", "7500MAH"],
-    image: "https://drive.google.com/thumbnail?id=12WXpj2yLrWPECWNpXSTg6eFlZs8LzZBl&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 249,
-    slug: "xiaomi-note-17-2027-128gb-6-99-amoled-120hz-8gb",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "NOTE 17 2027",
-    variant: "128GB, 6.99\" AMOLED 120HZ, 8GB RAM 4+4",
-    price: 13299, oldPrice: null,
-    short: "128GB / 8GB RAM / 6.99\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.99\" AMOLED 120HZ", "8GB RAM 4+4"],
-    image: "https://drive.google.com/thumbnail?id=1oKdceiOQQ0VXqYqEDmA93_FNLMO5PHBW&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 1280,
-    slug: "xiaomi-note-17-pro-5g-256gb-6-83-amoled-120hz-12g",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "NOTE 17 PRO 5G",
-    variant: "256GB, 6.83\" AMOLED 120HZ, 12GB RAM 6+6, 8340 MAH BATERIA",
-    price: 20499, oldPrice: null,
-    short: "256GB / 12GB RAM / 6.83\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.83\" AMOLED 120HZ", "12GB RAM 6+6", "8340 MAH BATERIA"],
-    image: "https://drive.google.com/thumbnail?id=1FXIbLds_ek7UBKNgHb68GIv_KQFiFwM5&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 1281,
     slug: "xiaomi-note-17-pro-5g-512gb-6-83-amoled-120hz-16g",
     category: "celulares",
@@ -1559,20 +1503,6 @@ window.PRODUCTS = [
     short: "512GB / 16GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.67\" AMOLED 120HZ", "16GB RAM 8+8", "200MP", "9210 MAH BATERIA"],
     image: "https://drive.google.com/thumbnail?id=1vpllYxr5EB7zXo969rDQddlJB-dKw_TI&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 164,
-    slug: "xiaomi-poco-x8-pro-5g-512gb-6-59-amoled-120hz-24g",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "POCO X8 PRO 5G",
-    variant: "512GB, 6.59\" AMOLED 120HZ, 24GB RAM 12+12, 6500 MAH",
-    price: 27299, oldPrice: null,
-    short: "512GB / 24GB RAM / 6.59\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["512GB", "6.59\" AMOLED 120HZ", "24GB RAM 12+12", "6500 MAH"],
-    image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1853,34 +1783,6 @@ window.PRODUCTS = [
     short: "128GB / 8GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" AMOLED 120HZ", "8GB RAM"],
     image: "https://drive.google.com/thumbnail?id=1AKQvmM4KJeyRNVP4nqrRwEXS5pYzjp22&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 190,
-    slug: "samsung-galaxy-a57-5g-tpa-gto-256gb-6-7-amoled-120hz-16gb",
-    category: "celulares",
-    brand: "SAMSUNG",
-    name: "GALAXY A57 5G TPA/GTO",
-    variant: "256GB, 6.7\" AMOLED 120HZ, 16GB RAM 8+8",
-    price: 27499, oldPrice: null,
-    short: "256GB / 16GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.7\" AMOLED 120HZ", "16GB RAM 8+8"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 194,
-    slug: "samsung-galaxy-s26-ultra-tpa-gto-ds-1tb-6-9-16gb-ram",
-    category: "celulares",
-    brand: "SAMSUNG",
-    name: "GALAXY S26 ULTRA TPA/GTO DS",
-    variant: "1TB, 6.9\", 16GB RAM",
-    price: 87979, oldPrice: null,
-    short: "1TB / 16GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["1TB", "6.9\"", "16GB RAM"],
-    image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
