@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-10 08:00:13 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-14 08:00:41 -0400";
 
 window.PRODUCTS = [
   {
@@ -373,20 +373,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 31,
-    slug: "xiaomi-redmi-pad-2-128gb-11-4gb-ram",
-    category: "tablets",
-    brand: "XIAOMI",
-    name: "XIAOMI REDMI PAD 2",
-    variant: "128GB, 11\", 4GB RAM",
-    price: 12099, oldPrice: null,
-    short: "128GB / 4GB RAM. Tablet nueva con garantia. Configurada y probada antes de salir de nuestras manos.",
-    specs: ["128GB", "11\"", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=17KV1H-2XXgA-v49upXGJYqkhhy-u1e5H&sz=w800",
-    gradient: ["#1f3a4a", "#0a1a25"],
-    stock: 3
-  },
-  {
     id: 1262,
     slug: "xiaomi-redmi-pad-2-256gb-11-4gb-ram",
     category: "tablets",
@@ -467,20 +453,6 @@ window.PRODUCTS = [
     short: "32GB / 3GB RAM / 5.5\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["32GB", "5.5\"", "3GB RAM"],
     image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 261,
-    slug: "vortex-jk68-32gb-6-745-4gb-ram",
-    category: "celulares",
-    brand: "VORTEX",
-    name: "VORTEX JK68",
-    variant: "32GB, 6.745\", 4GB RAM",
-    price: 5049, oldPrice: null,
-    short: "32GB / 4GB RAM / 6.745\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["32GB", "6.745\"", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1wsDNwXzW2XNPtVnNexP-8epZ64I5DT23&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -659,7 +631,7 @@ window.PRODUCTS = [
     brand: "BLU",
     name: "BLU C9",
     variant: "64GB, 6.6\", 6GB RAM 2+4",
-    price: 5799, oldPrice: null,
+    price: 5999, oldPrice: null,
     short: "64GB / 6GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.6\"", "6GB RAM 2+4"],
     image: null,
@@ -676,20 +648,6 @@ window.PRODUCTS = [
     price: 6599, oldPrice: null,
     short: "64GB / 6GB RAM / 6.56\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.56\" 120HZ", "6GB RAM 2+4"],
-    image: "https://drive.google.com/thumbnail?id=1l2sgkJ5kmbqV9wHFg_GeL_k_Ci-M6Pp2&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 233,
-    slug: "coolpad-cp12-neo-128gb-6-56-120hz-10gb-ram-4",
-    category: "celulares",
-    brand: "COOLPAD",
-    name: "CP12 NEO",
-    variant: "128GB, 6.56\" 120HZ, 10GB RAM 4+6",
-    price: 7099, oldPrice: null,
-    short: "128GB / 10GB RAM / 6.56\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.56\" 120HZ", "10GB RAM 4+6"],
     image: "https://drive.google.com/thumbnail?id=1l2sgkJ5kmbqV9wHFg_GeL_k_Ci-M6Pp2&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
@@ -821,6 +779,20 @@ window.PRODUCTS = [
     stock: 3
   },
   {
+    id: 246,
+    slug: "cubot-kingkong-es-5-128gb-6-88-12gb-ram-6-6",
+    category: "celulares",
+    brand: "CUBOT",
+    name: "KINGKONG ES 5",
+    variant: "128GB, 6.88\", 12GB RAM 6+6",
+    price: 10399, oldPrice: null,
+    short: "128GB / 12GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["128GB", "6.88\"", "12GB RAM 6+6"],
+    image: "https://drive.google.com/thumbnail?id=1xW-5uzoNb2MByAH6BEKILDBGStCtk4fg&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
     id: 72,
     slug: "cubot-x100-256gb-6-88-fhd-120hz-16gb",
     category: "celulares",
@@ -831,20 +803,6 @@ window.PRODUCTS = [
     short: "256GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.88\" FHD+ 120HZ", "16GB RAM 8+8", "PANT", "TRAS. 1.72\""],
     image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 248,
-    slug: "oukitel-c1-pro-256gb-6-52-4gb-ram-4-12",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "C1 PRO",
-    variant: "256GB. 6.52\", 4GB RAM 4+12",
-    price: 8499, oldPrice: null,
-    short: "256GB / 4GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB. 6.52\"", "4GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1kahMHl0iEjaDwfQjbeYb6ak63XMbiSRY&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -877,6 +835,34 @@ window.PRODUCTS = [
     stock: 3
   },
   {
+    id: 1295,
+    slug: "oukitel-c18-64gb-6-52-16gb-ram-4-12",
+    category: "celulares",
+    brand: "OUKITEL",
+    name: "C18",
+    variant: "64GB, 6.52\", 16GB RAM 4+12",
+    price: 7399, oldPrice: null,
+    short: "64GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["64GB", "6.52\"", "16GB RAM 4+12"],
+    image: "https://drive.google.com/thumbnail?id=1JptTpE3emEByDZpvMNYhoZ9NaTMVSZhK&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 1296,
+    slug: "oukitel-c18-pro-max-128gb-6-9-16gb-ram-4-12",
+    category: "celulares",
+    brand: "OUKITEL",
+    name: "C18 PRO MAX",
+    variant: "128GB, 6.9\", 16GB RAM 4+12",
+    price: 8699, oldPrice: null,
+    short: "128GB / 16GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["128GB", "6.9\"", "16GB RAM 4+12"],
+    image: "https://drive.google.com/thumbnail?id=1ev0al-tRZLxb3SINRppW31yWNDCqWGgt&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
     id: 82,
     slug: "oukitel-c61-128gb-6-88-16gb-ram-4-12",
     category: "celulares",
@@ -901,6 +887,20 @@ window.PRODUCTS = [
     short: "128GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.88\". 16GB RAM 4+12"],
     image: null,
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 1297,
+    slug: "oukitel-c62-64gb-6-88-16gb-ram-4-12-do",
+    category: "celulares",
+    brand: "OUKITEL",
+    name: "C62",
+    variant: "64GB, 6.88\". 16GB RAM 4+12, DOBLE PANTALLA",
+    price: 7699, oldPrice: null,
+    short: "64GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["64GB", "6.88\". 16GB RAM 4+12", "DOBLE PANTALLA"],
+    image: "https://drive.google.com/thumbnail?id=1_9_VJQ9LGyJ8xnTPeU_4M0flmFIInxOv&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -943,20 +943,6 @@ window.PRODUCTS = [
     short: "256GB / 24GB RAM / 7.2\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "7.2\"", "24GB RAM 8+16"],
     image: "https://drive.google.com/thumbnail?id=1IU50WV6tNt6HhzkjpIF-Bn3vSmfrBS8I&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 262,
-    slug: "oukitel-wp23-s-64gb-6-52-16gb-ram-4-12",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "WP23 S",
-    variant: "64GB, 6.52\", 16GB RAM 4+12",
-    price: 9399, oldPrice: null,
-    short: "64GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["64GB", "6.52\"", "16GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1q6F7Idlpo1slBHkiqM8YKfnWw20J7P0M&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1012,20 +998,6 @@ window.PRODUCTS = [
     price: 12399, oldPrice: null,
     short: "256GB / 24GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.52\"", "24GB RAM 8+16"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 100,
-    slug: "oukitel-wp53s-128gb-6-52-16gb-ram-4-12-i",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "WP53S",
-    variant: "128GB, 6.52\", 16GB RAM 4+12, INCL. BOCINA Y LINTERNA",
-    price: 11199, oldPrice: null,
-    short: "128GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.52\"", "16GB RAM 4+12", "INCL. BOCINA Y LINTERNA"],
     image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
@@ -1493,34 +1465,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 1288,
-    slug: "xiaomi-redmi-14c-256gb-6-88-16gb-ram-8-8",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "REDMI 14C",
-    variant: "256GB, 6.88\", 16GB RAM 8+8",
-    price: 10099, oldPrice: null,
-    short: "256GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.88\"", "16GB RAM 8+8"],
-    image: "https://drive.google.com/thumbnail?id=1V8P3z_P_jhxmMafYjnNefBY4pi787I9Q&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 219,
-    slug: "xiaomi-redmi-17-128gb-6-9-fhd-120hz-8gb-r",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "REDMI 17",
-    variant: "128GB, 6.9\"  FHD+ 120HZ, 8GB RAM 4+4, 7500MAH",
-    price: 11299, oldPrice: null,
-    short: "128GB / 8GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.9\"  FHD+ 120HZ", "8GB RAM 4+4", "7500MAH"],
-    image: "https://drive.google.com/thumbnail?id=12WXpj2yLrWPECWNpXSTg6eFlZs8LzZBl&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 1281,
     slug: "xiaomi-note-17-pro-5g-512gb-6-83-amoled-120hz-16g",
     category: "celulares",
@@ -1647,20 +1591,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 267,
-    slug: "honor-x6e-256gb-6-61-120hz-8gb-ram-4",
-    category: "celulares",
-    brand: "HONOR",
-    name: "X6E",
-    variant: "256GB, 6.61\" 120HZ, 8GB RAM 4+4",
-    price: 14099, oldPrice: null,
-    short: "256GB / 8GB RAM / 6.61\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.61\" 120HZ", "8GB RAM 4+4"],
-    image: "https://drive.google.com/thumbnail?id=1TdIz0VC0ZFjkzip6VHimlgDy02sC1K5H&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 268,
     slug: "honor-600-smart-honor-choice-cubuds-256gb-6-87-120hz-12gb-ram-6",
     category: "celulares",
@@ -1745,20 +1675,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 183,
-    slug: "samsung-galaxy-a16-tpa-gto-128gb-6-7-amoled-90hz-4gb-r",
-    category: "celulares",
-    brand: "SAMSUNG",
-    name: "GALAXY A16 TPA/GTO",
-    variant: "128GB, 6.7\" AMOLED 90HZ, 4GB RAM",
-    price: 10099, oldPrice: null,
-    short: "128GB / 4GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.7\" AMOLED 90HZ", "4GB RAM"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 184,
     slug: "samsung-galaxy-a17-tpa-gto-128gb-6-7-amoled-90hz-4gb-r",
     category: "celulares",
@@ -1825,6 +1741,34 @@ window.PRODUCTS = [
     short: "128GB / 8GB RAM / 6.7\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.7\" AMOLED 120HZ", "8GB RAM"],
     image: "https://drive.google.com/thumbnail?id=1AKQvmM4KJeyRNVP4nqrRwEXS5pYzjp22&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 191,
+    slug: "samsung-galaxy-s25-ultra-tpa-gto-ds-512gb-6-9-12gb-ram",
+    category: "celulares",
+    brand: "SAMSUNG",
+    name: "GALAXY S25 ULTRA TPA/GTO DS",
+    variant: "512GB, 6.9\", 12GB RAM",
+    price: 52999, oldPrice: null,
+    short: "512GB / 12GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["512GB", "6.9\"", "12GB RAM"],
+    image: "https://drive.google.com/thumbnail?id=1heaZMccThr3aHkNlxZ18Ky2PcL5jz5hg&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 193,
+    slug: "samsung-galaxy-s26-ultra-tpa-gto-ds-512gb-6-9-12gb-ram",
+    category: "celulares",
+    brand: "SAMSUNG",
+    name: "GALAXY S26 ULTRA TPA/GTO DS",
+    variant: "512GB, 6.9\", 12GB RAM",
+    price: 66779, oldPrice: null,
+    short: "512GB / 12GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["512GB", "6.9\"", "12GB RAM"],
+    image: null,
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
