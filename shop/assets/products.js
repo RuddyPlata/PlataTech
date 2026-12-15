@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-14 08:00:41 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-15 08:00:15 -0400";
 
 window.PRODUCTS = [
   {
@@ -821,20 +821,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 1275,
-    slug: "oukitel-c17-plus-256gb-6-9-24gb-ram-6-18",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "C17 PLUS",
-    variant: "256GB, 6.9\", 24GB RAM 6+18",
-    price: 10999, oldPrice: null,
-    short: "256GB / 24GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.9\"", "24GB RAM 6+18"],
-    image: "https://drive.google.com/thumbnail?id=1HzwP4S0XOaOmP3vCvkkc8HL81VTKfp8G&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 1295,
     slug: "oukitel-c18-64gb-6-52-16gb-ram-4-12",
     category: "celulares",
@@ -929,20 +915,6 @@ window.PRODUCTS = [
     short: "256GB / 24GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.88\"", "24GB RAM 6+18", "DOBLE PANTALLA"],
     image: "https://drive.google.com/thumbnail?id=1xjJ6ojLlstSJ3oXmIoEq4TJC4FST-T_T&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 1273,
-    slug: "oukitel-c69-256gb-7-2-24gb-ram-8-16",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "C69",
-    variant: "256GB, 7.2\", 24GB RAM 8+16",
-    price: 10599, oldPrice: null,
-    short: "256GB / 24GB RAM / 7.2\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "7.2\"", "24GB RAM 8+16"],
-    image: "https://drive.google.com/thumbnail?id=1IU50WV6tNt6HhzkjpIF-Bn3vSmfrBS8I&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1751,10 +1723,24 @@ window.PRODUCTS = [
     brand: "SAMSUNG",
     name: "GALAXY S25 ULTRA TPA/GTO DS",
     variant: "512GB, 6.9\", 12GB RAM",
-    price: 52999, oldPrice: null,
+    price: 56709, oldPrice: null,
     short: "512GB / 12GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.9\"", "12GB RAM"],
     image: "https://drive.google.com/thumbnail?id=1heaZMccThr3aHkNlxZ18Ky2PcL5jz5hg&sz=w800",
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 1298,
+    slug: "samsung-galaxy-s26-ultra-tpa-gto-ds-256gb-6-9-12gb-ram",
+    category: "celulares",
+    brand: "SAMSUNG",
+    name: "GALAXY S26 ULTRA TPA/GTO DS",
+    variant: "256GB, 6.9\". 12GB RAM",
+    price: 62009, oldPrice: null,
+    short: "256GB / 12GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["256GB", "6.9\". 12GB RAM"],
+    image: "https://drive.google.com/thumbnail?id=1NN93bjbMaF33q8Mtbjwq1-z1L_GlazLK&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1765,7 +1751,7 @@ window.PRODUCTS = [
     brand: "SAMSUNG",
     name: "GALAXY S26 ULTRA TPA/GTO DS",
     variant: "512GB, 6.9\", 12GB RAM",
-    price: 66779, oldPrice: null,
+    price: 72609, oldPrice: null,
     short: "512GB / 12GB RAM / 6.9\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.9\"", "12GB RAM"],
     image: null,
