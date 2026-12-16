@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-15 08:00:15 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-16 08:00:15 -0400";
 
 window.PRODUCTS = [
   {
@@ -457,20 +457,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 228,
-    slug: "dialn-juno-128gb-6-8-hd-4gb-ram",
-    category: "celulares",
-    brand: "DIALN",
-    name: "DIALN JUNO",
-    variant: "128GB, 6.8\" HD, 4GB RAM",
-    price: 6699, oldPrice: null,
-    short: "128GB / 4GB RAM / 6.8\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.8\" HD", "4GB RAM"],
-    image: "https://drive.google.com/thumbnail?id=1I5jNxSgJ8NwXxJAZSfuycQXK0OairyT1&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 45,
     slug: "hotwav-a26-ultra-128gb-6-75-120-hz-12gb-ram",
     category: "celulares",
@@ -891,20 +877,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 85,
-    slug: "oukitel-c62-128gb-6-88-16gb-ram-4-12-d",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "C62",
-    variant: "128GB, 6.88\". 16GB RAM 4+12, DOBLE PANTALLA",
-    price: 8999, oldPrice: null,
-    short: "128GB / 16GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.88\". 16GB RAM 4+12", "DOBLE PANTALLA"],
-    image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 1285,
     slug: "oukitel-c62-pro-256gb-6-88-24gb-ram-6-18-d",
     category: "celulares",
@@ -1083,6 +1055,20 @@ window.PRODUCTS = [
     short: "512GB / 36GB RAM / 6.8\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.8\" 120HZ", "36GB RAM 12+24", "200MP", "33000 LINTERNA Y PROYECTOR"],
     image: null,
+    gradient: ["#2d2d35", "#0a0a0c"],
+    stock: 3
+  },
+  {
+    id: 114,
+    slug: "itel-a50cs-64gb-6-6-90hz-6gb-ram-2-4",
+    category: "celulares",
+    brand: "ITEL",
+    name: "A50CS",
+    variant: "64GB, 6.6\" 90HZ, 6GB RAM 2+4",
+    price: 6399, oldPrice: null,
+    short: "64GB / 6GB RAM / 6.6\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
+    specs: ["64GB", "6.6\" 90HZ", "6GB RAM 2+4"],
+    image: "https://drive.google.com/thumbnail?id=1-Hieaxx77ylB3q8EOduNiR42eG2RHmfm&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1395,20 +1381,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 259,
-    slug: "xiaomi-redmi-watch-6-lite",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "REDMI WATCH 6 LITE",
-    variant: "",
-    price: 5599, oldPrice: null,
-    short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: [],
-    image: "https://drive.google.com/thumbnail?id=1CiVWRaiJ9DBtKIio2PZTZryTtSZFvS7C&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 146,
     slug: "xiaomi-sound-outdoor-ip67-waterproof-altavoz-bt",
     category: "celulares",
@@ -1461,20 +1433,6 @@ window.PRODUCTS = [
     short: "512GB / 16GB RAM / 6.67\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["512GB", "6.67\" AMOLED 120HZ", "16GB RAM 8+8", "200MP", "9210 MAH BATERIA"],
     image: "https://drive.google.com/thumbnail?id=1vpllYxr5EB7zXo969rDQddlJB-dKw_TI&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 1283,
-    slug: "xiaomi-poco-f8-pro-5g-512gb-6-59-amoled-120hz-24g",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "POCO F8 PRO 5G",
-    variant: "512GB, 6.59\" AMOLED 120HZ, 24GB RAM 12+12, 6210 MAH, SNAPDRAGON 8 ELITE",
-    price: 34999, oldPrice: null,
-    short: "512GB / 24GB RAM / 6.59\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["512GB", "6.59\" AMOLED 120HZ", "24GB RAM 12+12", "6210 MAH", "SNAPDRAGON 8 ELITE"],
-    image: "https://drive.google.com/thumbnail?id=1UjVLTpgST-tPcI1LDgbqyDMwAuyCtICC&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1615,20 +1573,6 @@ window.PRODUCTS = [
     short: "Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: [],
     image: null,
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 1274,
-    slug: "samsung-galaxy-f07-eu-64gb-6-7-90hz-4gb-ram-50mp",
-    category: "celulares",
-    brand: "SAMSUNG",
-    name: "GALAXY F07 EU",
-    variant: "64GB, 6.7 90HZ, 4GB RAM, 50MP",
-    price: 8599, oldPrice: null,
-    short: "64GB / 4GB RAM. Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["64GB", "6.7 90HZ", "4GB RAM", "50MP"],
-    image: "https://drive.google.com/thumbnail?id=1Swc1l3VyMef2QL4QUccFvnHDdgCKJaVY&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
