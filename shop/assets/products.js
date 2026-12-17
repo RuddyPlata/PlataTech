@@ -5,7 +5,7 @@
    Regenerar: python scripts/sync_products.py
    ════════════════════════════════════════════════════════ */
 
-window.PRODUCTS_LAST_SYNC = "2026-12-16 08:00:15 -0400";
+window.PRODUCTS_LAST_SYNC = "2026-12-17 08:00:13 -0400";
 
 window.PRODUCTS = [
   {
@@ -799,7 +799,7 @@ window.PRODUCTS = [
     brand: "OUKITEL",
     name: "C17",
     variant: "64GB, 6.52\", 16GB RAM 4+12",
-    price: 7599, oldPrice: null,
+    price: 7299, oldPrice: null,
     short: "64GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["64GB", "6.52\"", "16GB RAM 4+12"],
     image: "https://drive.google.com/thumbnail?id=1iCvbZrYPKQdkA1IoshjKDD1Ra25VP7Hc&sz=w800",
@@ -887,20 +887,6 @@ window.PRODUCTS = [
     short: "256GB / 24GB RAM / 6.88\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["256GB", "6.88\"", "24GB RAM 6+18", "DOBLE PANTALLA"],
     image: "https://drive.google.com/thumbnail?id=1xjJ6ojLlstSJ3oXmIoEq4TJC4FST-T_T&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 96,
-    slug: "oukitel-g6-128gb-6-52-16gb-ram-4-12",
-    category: "celulares",
-    brand: "OUKITEL",
-    name: "G6",
-    variant: "128GB, 6.52\", 16GB RAM 4+12",
-    price: 10799, oldPrice: null,
-    short: "128GB / 16GB RAM / 6.52\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["128GB", "6.52\"", "16GB RAM 4+12"],
-    image: "https://drive.google.com/thumbnail?id=1eUk9qwCH8Vxd40lv06ipyMQrMRR7zlAQ&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
@@ -1409,20 +1395,6 @@ window.PRODUCTS = [
     stock: 3
   },
   {
-    id: 1281,
-    slug: "xiaomi-note-17-pro-5g-512gb-6-83-amoled-120hz-16g",
-    category: "celulares",
-    brand: "XIAOMI",
-    name: "NOTE 17 PRO 5G",
-    variant: "512GB, 6.83\" AMOLED 120HZ, 16GB RAM 8+8, 8340 MAH BATERIA",
-    price: 24499, oldPrice: null,
-    short: "512GB / 16GB RAM / 6.83\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["512GB", "6.83\" AMOLED 120HZ", "16GB RAM 8+8", "8340 MAH BATERIA"],
-    image: "https://drive.google.com/thumbnail?id=1FXIbLds_ek7UBKNgHb68GIv_KQFiFwM5&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
     id: 1282,
     slug: "xiaomi-note-17-pro-max-5g-512gb-6-67-amoled-120hz-16g",
     category: "celulares",
@@ -1517,20 +1489,6 @@ window.PRODUCTS = [
     short: "128GB / 8GB RAM / 6.61\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
     specs: ["128GB", "6.61\" 120HZ", "8GB RAM 4+4"],
     image: "https://drive.google.com/thumbnail?id=1TdIz0VC0ZFjkzip6VHimlgDy02sC1K5H&sz=w800",
-    gradient: ["#2d2d35", "#0a0a0c"],
-    stock: 3
-  },
-  {
-    id: 268,
-    slug: "honor-600-smart-honor-choice-cubuds-256gb-6-87-120hz-12gb-ram-6",
-    category: "celulares",
-    brand: "HONOR",
-    name: "600 SMART + HONOR CHOICE CUBUDS",
-    variant: "256GB, 6.87\" 120HZ, 12GB RAM 6+6",
-    price: 20799, oldPrice: null,
-    short: "256GB / 12GB RAM / 6.87\". Celular nuevo, sellado y desbloqueado. Lo recibes listo para usar, con garantía y soporte real cuando lo necesites.",
-    specs: ["256GB", "6.87\" 120HZ", "12GB RAM 6+6"],
-    image: "https://drive.google.com/thumbnail?id=18v4GMl-CqH1m52Ayu1Tn1gJzzvdG2gRX&sz=w800",
     gradient: ["#2d2d35", "#0a0a0c"],
     stock: 3
   },
